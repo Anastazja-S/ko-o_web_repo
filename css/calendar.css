@@ -69,7 +69,7 @@
   top: 7px;
   z-index: 0;
   border-radius: 50%;
-  background: var(--lime);
+  background: var(--cyan);
 }
 .day.today span {
   position: relative;
@@ -128,7 +128,7 @@
 }
 .event-item div p {
   margin: 0 0 5px;
-  color: var(--green);
+  color: var(--blue);
   font-size: 9px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
