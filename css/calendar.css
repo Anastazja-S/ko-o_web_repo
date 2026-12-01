@@ -82,7 +82,7 @@
   right: 10px;
   bottom: 10px;
   border-radius: 50%;
-  background: var(--green);
+  background: var(--blue);
 }
 .events-list {
   border-top: 1px solid var(--line);
